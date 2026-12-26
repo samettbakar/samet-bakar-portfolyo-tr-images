@@ -2,7 +2,6 @@
 
 **AI Solutions Architect | Supply Chain & S&OP | Pilot to Production**
 
-- PDF: [Samet_Bakar_Portfolyo_TR.pdf](Samet_Bakar_Portfolyo_TR.pdf)
 - Kurumsal sürüm: [TR](https://samettbakar.github.io/assets/Samet_Bakar_Portfolio_Pro_TR.pdf) · [EN](https://samettbakar.github.io/assets/Samet_Bakar_Portfolio_Pro_EN.pdf)
 
 ![Sayfa 1](images/page-1.png)
